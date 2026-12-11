@@ -1,0 +1,331 @@
+{
+  "themes": [
+    {
+      "name": "貝貝彬兒歌",
+      "cover": "th_bebefinn",
+      "items": [
+        {
+          "title": "貝貝彬 聖誕節兒歌",
+          "type": "playlist",
+          "id": "PLeJxwSRU-ZWI",
+          "cover": "xmas"
+        },
+        {
+          "title": "貝貝彬 恐龍兒歌",
+          "type": "playlist",
+          "id": "PLGt1azYEPvzg",
+          "cover": "dino"
+        },
+        {
+          "title": "貝貝彬 遊戲兒歌",
+          "type": "playlist",
+          "id": "PLUtXdYTXknzM",
+          "cover": "games"
+        },
+        {
+          "title": "貝貝彬 交通工具兒歌",
+          "type": "playlist",
+          "id": "PLcNkvgGUnyZ8",
+          "cover": "car"
+        },
+        {
+          "title": "貝貝彬 動物兒歌",
+          "type": "playlist",
+          "id": "PLmvbJUFMx9ZOa_XPrsBlQHEYgZrD7JDVb",
+          "cover": "animal"
+        },
+        {
+          "title": "貝貝彬 跳舞系列",
+          "type": "playlist",
+          "id": "PLmvbJUFMx9ZN3mqVg7QpAUCHWe-JT0Gn7",
+          "cover": "dance"
+        }
+      ]
+    },
+    {
+      "name": "救援小英雄",
+      "cover": "th_rescue",
+      "items": [
+        {
+          "title": "救援小英雄 S2",
+          "type": "playlist",
+          "id": "PLVpLCK4usJs0",
+          "cover": "rescue_s2"
+        },
+        {
+          "title": "救援小英雄 S5",
+          "type": "playlist",
+          "id": "PLYN4eZs_WelM",
+          "cover": "rescue"
+        }
+      ]
+    },
+    {
+      "name": "東森幼幼台金曲",
+      "cover": "th_yoyo",
+      "items": [
+        {
+          "title": "台語兒歌",
+          "type": "playlist",
+          "id": "PLo_HY74ov2N2rrpzWYTIt2OZ84Ojm1AJz",
+          "cover": "yoyo_tw"
+        },
+        {
+          "title": "YOYO點點名金曲 MV",
+          "type": "playlist",
+          "id": "PLo_HY74ov2N1X_i77hkzQUwVQ-jjfLP9K",
+          "cover": "yoyo_mv"
+        },
+        {
+          "title": "熱門金曲卡通排行榜",
+          "type": "playlist",
+          "id": "PLo_HY74ov2N2et1uJujCj02oVFiG7XSJF",
+          "cover": "yoyo_top"
+        },
+        {
+          "title": "客語版點點名金曲",
+          "type": "playlist",
+          "id": "PLo_HY74ov2N048FiOaNB6mCaLR6AsvVh9",
+          "cover": "yoyo_hk"
+        },
+        {
+          "title": "Q版經典金曲 MV",
+          "type": "playlist",
+          "id": "PLo_HY74ov2N0OqMxr1XgzjLe1-QKaA36z",
+          "cover": "yoyo_q"
+        },
+        {
+          "title": "YOYO一起唱",
+          "type": "playlist",
+          "id": "PLo_HY74ov2N1gKJ5RGRrLtPOazPwCEyvw",
+          "cover": "yoyo_sing"
+        },
+        {
+          "title": "YOYO音樂盒",
+          "type": "playlist",
+          "id": "PLo_HY74ov2N27-SsCbtUeA51okoeE3NUA",
+          "cover": "yoyo_box"
+        }
+      ]
+    },
+    {
+      "name": "光之美少女",
+      "cover": "th_precure",
+      "items": [
+        {
+          "title": "美妙寵物光之美少女",
+          "type": "playlist",
+          "id": "PLPigENB3mw78",
+          "cover": "precure"
+        },
+        {
+          "title": "名偵探光之美少女",
+          "type": "playlist",
+          "id": "PLancnXO_Y2yk",
+          "cover": "precure2"
+        }
+      ]
+    },
+    {
+      "name": "碰碰狐和多奇",
+      "cover": "th_fox",
+      "items": [
+        {
+          "title": "和多奇一起玩顏色系列",
+          "type": "video",
+          "id": "XdKEuoagWzw",
+          "cover": "colors"
+        },
+        {
+          "title": "和多奇一起踢足球",
+          "type": "video",
+          "id": "NV3GWWqdvVo",
+          "cover": "soccer"
+        },
+        {
+          "title": "奇幻城嘉年華 音樂電影",
+          "type": "video",
+          "id": "tBLpdnL_wg8",
+          "cover": "movie"
+        }
+      ]
+    },
+    {
+      "name": "汪汪隊立大功",
+      "cover": "th_paw",
+      "items": [
+        {
+          "title": "水上救援",
+          "type": "playlist",
+          "id": "PLYCEcU_M9ywMS03iA1WBzebMgVCQnSuqu",
+          "cover": "water"
+        },
+        {
+          "title": "空中救援",
+          "type": "playlist",
+          "id": "PLYCEcU_M9ywNk5unqQP7HWi8Yhf8K9K5S",
+          "cover": "air"
+        },
+        {
+          "title": "消防救援",
+          "type": "playlist",
+          "id": "PLYCEcU_M9ywMTAMXjTBczBFKDEKuQALEj",
+          "cover": "fire"
+        },
+        {
+          "title": "恐龍與叢林救援",
+          "type": "playlist",
+          "id": "PLBHL-A1Erx5U",
+          "cover": "dino"
+        },
+        {
+          "title": "小礫與工程家族",
+          "type": "playlist",
+          "id": "PLFUKtiKiKlJE",
+          "cover": "cons"
+        }
+      ]
+    },
+    {
+      "name": "巧虎TV",
+      "cover": "th_qiaohu",
+      "items": [
+        {
+          "title": "1-2歲適用",
+          "type": "playlist",
+          "id": "PLMyYSBfFp63H2uRcE1X8rR3nRaWsdg1Ai",
+          "cover": "age1"
+        },
+        {
+          "title": "2-3歲（小小班適用）",
+          "type": "playlist",
+          "id": "PLMyYSBfFp63EjUFK9YLn_qzzAZAasJP1t",
+          "cover": "age2"
+        },
+        {
+          "title": "3-4歲（小班生適用）",
+          "type": "playlist",
+          "id": "PLMyYSBfFp63EmPxdRCT86ryb-xQKcUh8l",
+          "cover": "age3"
+        },
+        {
+          "title": "4-5歲（中班生適用）",
+          "type": "playlist",
+          "id": "PLMyYSBfFp63EhtaHi4fiDCSaSx7g7wO6_",
+          "cover": "age4"
+        },
+        {
+          "title": "5-6歲（大班生適用）",
+          "type": "playlist",
+          "id": "PLMyYSBfFp63H7nV4megrwYY9PkCNL3dIn",
+          "cover": "age5"
+        },
+        {
+          "title": "可愛巧虎島 S13",
+          "type": "playlist",
+          "id": "PLBaWgYb-4xpI",
+          "cover": "island"
+        },
+        {
+          "title": "可愛巧虎島 S12",
+          "type": "playlist",
+          "id": "PLVWUlCriu9xQ",
+          "cover": "island2"
+        }
+      ]
+    },
+    {
+      "name": "Super Wings 中文版",
+      "title": "Super Wings",
+      "cover": "th_superwings",
+      "items": [
+        {
+          "title": "Super Wings S1",
+          "type": "playlist",
+          "id": "PLo_HY74ov2N2kF9wwBnib-QyY7zY_et7T",
+          "cover": "sw1"
+        },
+        {
+          "title": "Super Wings S2",
+          "type": "playlist",
+          "id": "PLo_HY74ov2N2272pkz2foZXrjsTGD443z",
+          "cover": "sw2"
+        },
+        {
+          "title": "Super Wings S3",
+          "type": "playlist",
+          "id": "PLo_HY74ov2N1CPsj0T5x7565jPU1p7iq8",
+          "cover": "sw3"
+        },
+        {
+          "title": "Super Wings S4",
+          "type": "playlist",
+          "id": "PLo_HY74ov2N0QNQXPEkprrWw2ybHd6FOB",
+          "cover": "sw4"
+        },
+        {
+          "title": "Super Wings S5",
+          "type": "playlist",
+          "id": "PLo_HY74ov2N2l2qdAIkUDIwFapRMzULH4",
+          "cover": "sw5"
+        }
+      ]
+    },
+    {
+      "name": "蠟筆小新",
+      "cover": "th_shinchan",
+      "items": [
+        {
+          "title": "蠟筆小新 TV版",
+          "type": "playlist",
+          "id": "PLDfDiflGwSuU4JCQiQBbzukgdGGKD81Jq",
+          "cover": "live_shin"
+        }
+      ]
+    },
+    {
+      "name": "Live直播",
+      "cover": "th_live",
+      "dot": true,
+      "slot": 12,
+      "items": [
+        {
+          "title": "東森幼幼台 24HR 直播",
+          "type": "live",
+          "id": "BjY_jXI15ks",
+          "cover": "yoyo"
+        },
+        {
+          "title": "蠟筆小新 TV版",
+          "type": "live",
+          "id": "kle4Kb3avS4",
+          "cover": "live_shin"
+        },
+        {
+          "title": "蠟筆小新 劇場版",
+          "type": "live",
+          "id": "jAX6TIKSPio",
+          "cover": "live_shinm"
+        },
+        {
+          "title": "新哆啦A夢",
+          "type": "live",
+          "id": "xTYgMy0ZMuo",
+          "cover": "live_dora"
+        },
+        {
+          "title": "我們這一家",
+          "type": "live",
+          "id": "g4pN3pK1XvY",
+          "cover": "live_family"
+        },
+        {
+          "title": "中華一番",
+          "type": "live",
+          "id": "M9NCwwyUPpQ",
+          "cover": "live_chuka"
+        }
+      ]
+    }
+  ]
+}
