@@ -3,6 +3,10 @@
   "log": [
     {
       "date": "2026-12-12",
+      "text": "新增主題「媽媽老師」（10 個播放清單）"
+    },
+    {
+      "date": "2026-12-12",
       "text": "新增主題「鯊魚寶寶兒歌」（6 個播放清單）"
     },
     {
@@ -385,6 +389,72 @@
           "title": "鯊魚寶寶人氣兒歌 4",
           "type": "playlist",
           "id": "PLoH5Hm_9zTv1V3d7elhmcOV5R62nFs8BR",
+          "cover": "auto"
+        }
+      ]
+    },
+    {
+      "name": "媽媽老師",
+      "cover": "auto",
+      "items": [
+        {
+          "title": "動物小知識",
+          "type": "playlist",
+          "id": "PLwN20yop8FBZ8072HSN1_QjuGyjaiKkUd",
+          "cover": "auto"
+        },
+        {
+          "title": "中國節慶與文化",
+          "type": "playlist",
+          "id": "PLwN20yop8FBbz1mD32UfpLDli4o4MEe_D",
+          "cover": "auto"
+        },
+        {
+          "title": "生活能力好好學",
+          "type": "playlist",
+          "id": "PLwN20yop8FBZ99uDhpqdkdokwe7R27g45",
+          "cover": "auto"
+        },
+        {
+          "title": "好奇科學 為什麼？怎麼會？",
+          "type": "playlist",
+          "id": "PLwN20yop8FBZWBFG6V7l78Lpg8ZPjIJkt",
+          "cover": "auto"
+        },
+        {
+          "title": "戶外大冒險",
+          "type": "playlist",
+          "id": "PLwN20yop8FBYE-Ec38awRtIs4dB-UZjW2",
+          "cover": "auto"
+        },
+        {
+          "title": "簡單科學小實驗",
+          "type": "playlist",
+          "id": "PLwN20yop8FBavwRiK2hYVUkdS_Jm_m9yr",
+          "cover": "auto"
+        },
+        {
+          "title": "神奇昆蟲與小生物",
+          "type": "playlist",
+          "id": "PLwN20yop8FBZfHqu5fpgMeBN4NFZI9GTO",
+          "cover": "auto"
+        },
+        {
+          "title": "冬天與節慶樂趣",
+          "type": "playlist",
+          "id": "PLQXhPvPZJOmI",
+          "cover": "auto"
+        },
+        {
+          "title": "母親節特輯",
+          "type": "playlist",
+          "id": "PLwN20yop8FBZV41wWUvSWdmlX5ErkYV0r",
+          "cover": "auto"
+        },
+        {
+          "title": "農曆新年",
+          "type": "playlist",
+          "id": "PLwN20yop8FBZBYRU99JcKVV4k6JMhA1pa",
           "cover": "auto"
         }
       ]
