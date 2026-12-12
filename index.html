@@ -25,11 +25,11 @@
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent;-webkit-touch-callout:none}
 html,body{margin:0;height:100%;overflow:hidden;overscroll-behavior:none;background:#C9EBFF}
 body{font-family:"PingFang TC","Noto Sans TC","Noto Sans CJK TC","Microsoft JhengHei",sans-serif;user-select:none;-webkit-user-select:none;color:#4A4668}
-#app{position:fixed;inset:0;display:flex;flex-direction:column;background:linear-gradient(180deg,#C9EBFF 0%,#E4F6F2 55%,#FFF1D6 100%);overflow:hidden}
+#app{--sat:env(safe-area-inset-top,0px);position:fixed;inset:0;display:flex;flex-direction:column;background:linear-gradient(180deg,#C9EBFF 0%,#E4F6F2 55%,#FFF1D6 100%);overflow:hidden}
 #deco{position:absolute;inset:0;pointer-events:none;z-index:0}
 #deco i{position:absolute;font-style:normal;opacity:.8;line-height:1}
 #head{position:relative;z-index:2;flex:none;display:flex;align-items:center;justify-content:center;
-  padding-top:calc(env(safe-area-inset-top,0px) + var(--headtop));height:calc(env(safe-area-inset-top,0px) + var(--headtop) + var(--headh))}
+  padding-top:calc(var(--sat) + var(--headtop));height:calc(var(--sat) + var(--headtop) + var(--headh))}
 #head .in{position:relative;display:flex;align-items:center;justify-content:center;height:var(--headh)}
 #title{display:flex;align-items:center;white-space:nowrap;background:#fff;border:var(--tb) solid #FFB6CE;border-radius:999px;
   padding:0 calc(var(--ts)*.9);height:calc(var(--ts)*1.5);font-weight:900;font-size:var(--ts);letter-spacing:2px;box-shadow:0 4px 0 #FF9EC0}
@@ -62,7 +62,7 @@ body{font-family:"PingFang TC","Noto Sans TC","Noto Sans CJK TC","Microsoft Jhen
   font-weight:900;font-size:17px;border-radius:999px;padding:8px 18px;box-shadow:0 3px 0 rgba(196,54,107,.9)}
 #enumhost{position:fixed;left:-9999px;top:0;width:220px;height:140px;opacity:0;pointer-events:none}
 
-#hbar{position:absolute;left:0;right:0;top:calc(env(safe-area-inset-top,0px) + var(--headtop));height:var(--headh);pointer-events:none;z-index:3}
+#hbar{position:absolute;left:0;right:0;top:calc(var(--sat) + var(--headtop));height:var(--headh);pointer-events:none;z-index:3}
 .hb{position:absolute;top:50%;transform:translateY(-50%);display:none;align-items:center;justify-content:center;gap:6px;color:#fff;font-weight:900;font-size:var(--bs);
   padding:8px 18px;border-radius:999px;box-shadow:0 4px 0 rgba(0,0,0,.18);white-space:nowrap;cursor:pointer;pointer-events:auto}
 .hb:active{transform:translateY(-50%) scale(.96)}
@@ -77,8 +77,10 @@ body.home .hb{display:flex}
   #blog{left:46px;right:auto}
 }
 @media (orientation:landscape) and (max-height:520px){
-  .hb{padding:0;width:34px;height:34px;font-size:17px;border-radius:50%;box-shadow:0 3px 0 rgba(0,0,0,.18)}
-  .hb .lb{display:none}
+  .hb{padding:0 8px;width:132px;height:30px;font-size:15px;border-radius:999px;box-shadow:0 4px 0 rgba(0,0,0,.18)}
+  .hb .lb{display:inline}
+  #bwish{left:var(--padx)}
+  #blog{left:auto;right:var(--padx)}
 }
 #panel{display:none;position:relative;z-index:1}
 #wrap.pn{scroll-snap-type:none}
@@ -126,7 +128,7 @@ body.home #inst.on{display:flex}
 <script>
 (function(){
 'use strict';
-var WEB_VER='1.5.4';
+var WEB_VER='1.5.5';
 var RAW='https://raw.githubusercontent.com/austin7195/kidsplayer-data/main/catalog.json';
 var LC=['#FF6F91','#FFB000','#2FBF8F','#3BA9F0','#9B6BFF','#FF6F91','#FFB000'];
 var $=function(s){return document.querySelector(s)};
@@ -160,16 +162,17 @@ function layout(){
   var s=root.style;
   s.setProperty('--cols',cols);
   s.setProperty('--padx',padx+'px');
+  s.setProperty('--sat',short?'0px':'env(safe-area-inset-top,0px)');
   s.setProperty('--gap',gap+'px');
   s.setProperty('--ts',ts+'px');
   s.setProperty('--tb',Math.max(3,Math.round(ts/9))+'px');
   s.setProperty('--vs',(big?22:(mid?18:14))+'px');
   s.setProperty('--bs',(big?22:(mid?19:15))+'px');
-  s.setProperty('--headtop',(short?8:(big?14:(mid?16:14)))+'px');
+  s.setProperty('--headtop',(short?4:(big?14:(mid?16:14)))+'px');
   s.setProperty('--headh',Math.round(ts*(short?1.7:1.65))+'px');
   s.setProperty('--footh',(short?30:(big?44:42))+'px');
   s.setProperty('--fss',(short?15:(mid?18:17))+'px');
-  s.setProperty('--topgap',(short?10:(big?28:(mid?26:24)))+'px');
+  s.setProperty('--topgap',(short?18:(big?28:(mid?26:24)))+'px');
   s.setProperty('--botgap',(short?8:14)+'px');
   s.setProperty('--dotsz',Math.round(ts*.4)+'px');
   var colW=(W-2*padx-(cols-1)*gap)/cols;
