@@ -234,7 +234,7 @@ function buildGrid(cells,msg){
   $('#msg').textContent=msg||'';
   $('#wrap').scrollTop=0;
   cells.forEach(function(c,i){
-    var d=document.createElement('div');d.className='card';
+    var d=document.createElement('div');d.className='card';if(c.dot)d.style.background='linear-gradient(160deg,#F77FB0,#9B6BFF)';   /* Live：圖片讀不到時至少是粉紫色 */
     var im=document.createElement('img');im.className='cov';im.alt='';im.draggable=false;
     im.onerror=function(){if(c.fallback&&im.getAttribute('data-fb')!=='1'){im.setAttribute('data-fb','1');im.src=c.fallback}else{im.style.visibility='hidden'}};
     if(c.img)im.src=c.img;else if(c.fallback)im.src=c.fallback;
