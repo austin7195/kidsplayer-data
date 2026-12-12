@@ -3,6 +3,10 @@
   "log": [
     {
       "date": "2026-12-12",
+      "text": "新增主題「注音學習篇」（1 個播放清單）"
+    },
+    {
+      "date": "2026-12-12",
       "text": "新增主題「媽媽老師」（10 個播放清單）"
     },
     {
@@ -455,6 +459,18 @@
           "title": "農曆新年",
           "type": "playlist",
           "id": "PLwN20yop8FBZBYRU99JcKVV4k6JMhA1pa",
+          "cover": "auto"
+        }
+      ]
+    },
+    {
+      "name": "注音學習篇",
+      "cover": "auto",
+      "items": [
+        {
+          "title": "注音學習篇",
+          "type": "playlist",
+          "id": "PLMcWo7WfMTKkb4VmnfoqjT3AtZa_JDvJF",
           "cover": "auto"
         }
       ]
