@@ -1,8 +1,51 @@
 {
   "themes": [
     {
+      "name": "Live直播",
+      "cover": "th_live",
+      "dot": true,
+      "items": [
+        {
+          "title": "東森幼幼台 24HR 直播",
+          "type": "live",
+          "id": "BjY_jXI15ks",
+          "cover": "yoyo"
+        },
+        {
+          "title": "蠟筆小新 TV版",
+          "type": "live",
+          "id": "kle4Kb3avS4",
+          "cover": "live_shin"
+        },
+        {
+          "title": "蠟筆小新 劇場版",
+          "type": "live",
+          "id": "jAX6TIKSPio",
+          "cover": "live_shinm"
+        },
+        {
+          "title": "新哆啦A夢",
+          "type": "live",
+          "id": "xTYgMy0ZMuo",
+          "cover": "live_dora"
+        },
+        {
+          "title": "我們這一家",
+          "type": "live",
+          "id": "g4pN3pK1XvY",
+          "cover": "live_family"
+        },
+        {
+          "title": "中華一番",
+          "type": "live",
+          "id": "M9NCwwyUPpQ",
+          "cover": "live_chuka"
+        }
+      ]
+    },
+    {
       "name": "貝貝彬兒歌",
-      "cover": "th_bebefinn",
+      "cover": "auto",
       "items": [
         {
           "title": "貝貝彬 聖誕節兒歌",
@@ -44,7 +87,7 @@
     },
     {
       "name": "救援小英雄",
-      "cover": "th_rescue",
+      "cover": "auto",
       "items": [
         {
           "title": "救援小英雄 S2",
@@ -62,7 +105,7 @@
     },
     {
       "name": "東森幼幼台金曲",
-      "cover": "th_yoyo",
+      "cover": "auto",
       "items": [
         {
           "title": "台語兒歌",
@@ -110,7 +153,7 @@
     },
     {
       "name": "光之美少女",
-      "cover": "th_precure",
+      "cover": "auto",
       "items": [
         {
           "title": "美妙寵物光之美少女",
@@ -128,7 +171,7 @@
     },
     {
       "name": "碰碰狐和多奇",
-      "cover": "th_fox",
+      "cover": "auto",
       "items": [
         {
           "title": "和多奇一起玩顏色系列",
@@ -152,7 +195,7 @@
     },
     {
       "name": "汪汪隊立大功",
-      "cover": "th_paw",
+      "cover": "auto",
       "items": [
         {
           "title": "水上救援",
@@ -188,7 +231,7 @@
     },
     {
       "name": "巧虎TV",
-      "cover": "th_qiaohu",
+      "cover": "auto",
       "items": [
         {
           "title": "1-2歲適用",
@@ -237,7 +280,7 @@
     {
       "name": "Super Wings 中文版",
       "title": "Super Wings",
-      "cover": "th_superwings",
+      "cover": "auto",
       "items": [
         {
           "title": "Super Wings S1",
@@ -273,57 +316,13 @@
     },
     {
       "name": "蠟筆小新",
-      "cover": "th_shinchan",
+      "cover": "auto",
       "items": [
         {
           "title": "蠟筆小新 TV版",
           "type": "playlist",
           "id": "PLDfDiflGwSuU4JCQiQBbzukgdGGKD81Jq",
           "cover": "live_shin"
-        }
-      ]
-    },
-    {
-      "name": "Live直播",
-      "cover": "th_live",
-      "dot": true,
-      "slot": 12,
-      "items": [
-        {
-          "title": "東森幼幼台 24HR 直播",
-          "type": "live",
-          "id": "BjY_jXI15ks",
-          "cover": "yoyo"
-        },
-        {
-          "title": "蠟筆小新 TV版",
-          "type": "live",
-          "id": "kle4Kb3avS4",
-          "cover": "live_shin"
-        },
-        {
-          "title": "蠟筆小新 劇場版",
-          "type": "live",
-          "id": "jAX6TIKSPio",
-          "cover": "live_shinm"
-        },
-        {
-          "title": "新哆啦A夢",
-          "type": "live",
-          "id": "xTYgMy0ZMuo",
-          "cover": "live_dora"
-        },
-        {
-          "title": "我們這一家",
-          "type": "live",
-          "id": "g4pN3pK1XvY",
-          "cover": "live_family"
-        },
-        {
-          "title": "中華一番",
-          "type": "live",
-          "id": "M9NCwwyUPpQ",
-          "cover": "live_chuka"
         }
       ]
     }
