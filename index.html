@@ -94,13 +94,19 @@ body.home .hb{display:flex}
 .le .t{flex:1;min-width:0;font-weight:800;font-size:18px;color:#2B2550;line-height:1.45}
 .le .n{flex:none;background:#FF3B4E;color:#fff;border-radius:8px;padding:1px 8px;font-size:13px;font-weight:900;margin-top:2px}
 @media (max-width:699px){.le{flex-wrap:wrap;gap:8px 10px}.le .t{flex:1 0 100%;order:3}}
+#inst{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(env(safe-area-inset-bottom,0px) + 54px);z-index:30;display:none;align-items:center;gap:12px;
+  width:max-content;max-width:calc(100% - 32px);box-sizing:border-box;background:#fff;border:3px solid #C9B6F2;border-radius:26px;padding:10px 12px 10px 18px;
+  box-shadow:0 8px 22px rgba(80,60,150,.32);font-weight:800;color:#2B2550;font-size:15px;line-height:1.35}
+body.home #inst.on{display:flex}
+#instgo{flex:none;border:0;border-radius:999px;background:#F0508A;color:#fff;font-family:inherit;font-weight:900;font-size:16px;padding:8px 18px;box-shadow:0 3px 0 #C4366B}
+#instx{flex:none;font-style:normal;color:#8A84A8;font-size:18px;padding:2px 6px;cursor:pointer}
 </style>
 </head>
 <body>
 <div id="app">
   <div id="deco"></div>
   <div id="head"><div id="hbar"><div id="back" style="display:none">◀ 返回</div><div class="hb" id="bwish"><span class="ic">✨</span><span class="lb">片源許願池</span></div><div class="hb" id="blog"><span class="ic">📋</span><span class="lb">更新紀錄</span><i class="nd" id="logdot"></i></div></div><div class="in"><div id="title"></div><div id="ver"></div></div></div>
-  <div id="wrap"><div id="grid"></div><div id="panel"></div><div id="msg"></div></div>
+  <div id="inst"><span id="insttx"></span><button id="instgo">安裝</button><i id="instx">✕</i></div><div id="wrap"><div id="grid"></div><div id="panel"></div><div id="msg"></div></div>
   <div id="foot"><span id="status">更新時間：讀取中…</span><span id="dev"></span></div>
 </div>
 <div id="pv"><div id="ytp"></div><div id="pback">◀ 返回</div></div>
@@ -108,7 +114,7 @@ body.home .hb{display:flex}
 <script>
 (function(){
 'use strict';
-var WEB_VER='1.5.0';
+var WEB_VER='1.5.2';
 var RAW='https://raw.githubusercontent.com/austin7195/kidsplayer-data/main/catalog.json';
 var LC=['#FF6F91','#FFB000','#2FBF8F','#3BA9F0','#9B6BFF','#FF6F91','#FFB000'];
 var $=function(s){return document.querySelector(s)};
@@ -496,6 +502,34 @@ function showLog(){
 }
 $('#bwish').addEventListener('click',function(){go({t:'wish'})});
 $('#blog').addEventListener('click',function(){go({t:'log'})});
+
+/* ---------- 安裝到主畫面 ---------- */
+var deferredInstall=null;
+function isStandalone(){return (window.matchMedia&&matchMedia('(display-mode: standalone)').matches)||window.navigator.standalone===true}
+function isIPadDev(){return /iPad/.test(navigator.userAgent)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1)}
+function isIOSDev(){return /iPhone|iPod/.test(navigator.userAgent)||isIPadDev()}
+function instDismissed(){var t=parseInt(lsGet('inst_x')||'0',10)||0;return Date.now()-t<7*86400000}
+function updateInst(){
+  var el=$('#inst'),on=false;
+  if(!isStandalone()&&!instDismissed()){
+    if(deferredInstall){
+      $('#insttx').innerHTML='📲 安裝到主畫面<br>像 App 一樣全螢幕';$('#instgo').style.display='';on=true;
+    }else if(isIOSDev()){
+      $('#insttx').innerHTML=/CriOS|FxiOS|EdgiOS/.test(navigator.userAgent)?'📲 點網址列的分享 <b>⬆︎</b><br>再選「加入主畫面」':isIPadDev()?'📲 點右上角分享 <b>⬆︎</b>，再選「加入主畫面」':'📲 點下方分享 <b>⬆︎</b>，再選「加入主畫面」';
+      $('#instgo').style.display='none';on=true;
+    }
+  }
+  el.className=on?'on':'';
+}
+window.addEventListener('beforeinstallprompt',function(e){e.preventDefault();deferredInstall=e;updateInst()});
+window.addEventListener('appinstalled',function(){deferredInstall=null;updateInst()});
+$('#instgo').addEventListener('click',function(){
+  if(!deferredInstall)return;
+  deferredInstall.prompt();
+  deferredInstall.userChoice.then(function(){deferredInstall=null;updateInst()});
+});
+$('#instx').addEventListener('click',function(){lsSet('inst_x',String(Date.now()));updateInst()});
+updateInst();
 
 /* ---------- 導覽 ---------- */
 function render(){
