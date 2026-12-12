@@ -40,6 +40,12 @@
           "type": "live",
           "id": "M9NCwwyUPpQ",
           "cover": "live_chuka"
+        },
+        {
+          "title": "鯊魚寶寶 聖誕節兒歌 直播",
+          "type": "live",
+          "id": "rMuieWz4GRE",
+          "cover": "auto"
         }
       ]
     },
@@ -323,6 +329,48 @@
           "type": "playlist",
           "id": "PLDfDiflGwSuU4JCQiQBbzukgdGGKD81Jq",
           "cover": "live_shin"
+        }
+      ]
+    },
+    {
+      "name": "鯊魚寶寶兒歌",
+      "cover": "auto",
+      "items": [
+        {
+          "title": "鯊魚寶寶醫生遊戲 全系列",
+          "type": "playlist",
+          "id": "PLoH5Hm_9zTv1XVGTGxD93N8qYlflBdPbc",
+          "cover": "auto"
+        },
+        {
+          "title": "Baby Shark 睡前童謠有聲書",
+          "type": "playlist",
+          "id": "PLoH5Hm_9zTv0kJlyFJhkptM9Jk0iuHqwF",
+          "cover": "auto"
+        },
+        {
+          "title": "鯊魚寶寶人氣兒歌 1",
+          "type": "playlist",
+          "id": "PLoH5Hm_9zTv3PEzT2OWh6AZb6QWr4Ywll",
+          "cover": "auto"
+        },
+        {
+          "title": "鯊魚寶寶人氣兒歌 2",
+          "type": "playlist",
+          "id": "PLoH5Hm_9zTv0m4bZZgAQ24rYKYFC17Oni",
+          "cover": "auto"
+        },
+        {
+          "title": "鯊魚寶寶人氣兒歌 3",
+          "type": "playlist",
+          "id": "PLoH5Hm_9zTv1hjYQ5D13ohnZ7gPA5MUNt",
+          "cover": "auto"
+        },
+        {
+          "title": "鯊魚寶寶人氣兒歌 4",
+          "type": "playlist",
+          "id": "PLoH5Hm_9zTv1V3d7elhmcOV5R62nFs8BR",
+          "cover": "auto"
         }
       ]
     }
