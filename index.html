@@ -76,6 +76,10 @@ body.home .hb{display:flex}
   #bwish{left:10px}
   #blog{left:46px;right:auto}
 }
+@media (orientation:landscape) and (max-height:520px){
+  .hb{padding:0;width:34px;height:34px;font-size:17px;border-radius:50%;box-shadow:0 3px 0 rgba(0,0,0,.18)}
+  .hb .lb{display:none}
+}
 #panel{display:none;position:relative;z-index:1}
 #wrap.pn{scroll-snap-type:none}
 .pgrid{display:grid;grid-template-columns:minmax(0,1fr);gap:var(--gap);align-items:start}
@@ -122,7 +126,7 @@ body.home #inst.on{display:flex}
 <script>
 (function(){
 'use strict';
-var WEB_VER='1.5.3';
+var WEB_VER='1.5.4';
 var RAW='https://raw.githubusercontent.com/austin7195/kidsplayer-data/main/catalog.json';
 var LC=['#FF6F91','#FFB000','#2FBF8F','#3BA9F0','#9B6BFF','#FF6F91','#FFB000'];
 var $=function(s){return document.querySelector(s)};
@@ -150,8 +154,9 @@ function layout(){
   var W=window.innerWidth,H=window.innerHeight;
   var big=W>=1000,mid=W>=700;
   var cols=big?4:(mid?(W>H?4:3):2);
-  var padx=big?48:(mid?40:20),gap=big?28:(mid?24:16);
-  var ts=big?36:(mid?30:20);
+  var short=(H<=520&&W>H);
+  var padx=big?48:(mid?(short?28:40):20),gap=big?28:(mid?(short?12:24):16);
+  var ts=big?36:(mid?(short?22:30):20);
   var s=root.style;
   s.setProperty('--cols',cols);
   s.setProperty('--padx',padx+'px');
@@ -160,12 +165,12 @@ function layout(){
   s.setProperty('--tb',Math.max(3,Math.round(ts/9))+'px');
   s.setProperty('--vs',(big?22:(mid?18:14))+'px');
   s.setProperty('--bs',(big?22:(mid?19:15))+'px');
-  s.setProperty('--headtop',(big?14:(mid?16:14))+'px');
-  s.setProperty('--headh',Math.round(ts*1.65)+'px');
-  s.setProperty('--footh',(big?44:42)+'px');
-  s.setProperty('--fss',(mid?18:17)+'px');
-  s.setProperty('--topgap',(big?28:(mid?26:24))+'px');
-  s.setProperty('--botgap','14px');
+  s.setProperty('--headtop',(short?8:(big?14:(mid?16:14)))+'px');
+  s.setProperty('--headh',Math.round(ts*(short?1.7:1.65))+'px');
+  s.setProperty('--footh',(short?30:(big?44:42))+'px');
+  s.setProperty('--fss',(short?15:(mid?18:17))+'px');
+  s.setProperty('--topgap',(short?10:(big?28:(mid?26:24)))+'px');
+  s.setProperty('--botgap',(short?8:14)+'px');
   s.setProperty('--dotsz',Math.round(ts*.4)+'px');
   var colW=(W-2*padx-(cols-1)*gap)/cols;
   s.setProperty('--rad',Math.round(Math.min(26,colW*.1))+'px');
@@ -173,7 +178,7 @@ function layout(){
   var wrap=$('#wrap');
   var wh=wrap.clientHeight;
   var topgap=parseInt(getComputedStyle(root).getPropertyValue('--topgap'))||26;
-  var avail=wh-topgap-14;
+  var avail=wh-topgap-(short?8:14);
   var ideal=colW/1.33;
   var R=Math.max(2,Math.round((avail+gap)/(ideal+gap)));
   var rowh=(avail-(R-1)*gap)/R;
