@@ -1,4 +1,19 @@
 {
+  "wishUrl": "",
+  "log": [
+    {
+      "date": "2026-12-12",
+      "text": "新增主題「鯊魚寶寶兒歌」（6 個播放清單）"
+    },
+    {
+      "date": "2026-12-12",
+      "text": "Live直播 新增「鯊魚寶寶 聖誕節兒歌 直播」"
+    },
+    {
+      "date": "2026-12-12",
+      "text": "新增「片源許願池」與「更新紀錄」"
+    }
+  ],
   "themes": [
     {
       "name": "Live直播",
@@ -42,7 +57,7 @@
           "cover": "live_chuka"
         },
         {
-          "title": "鯊魚寶寶 聖誕節兒歌",
+          "title": "鯊魚寶寶 聖誕節兒歌 直播",
           "type": "live",
           "id": "rMuieWz4GRE",
           "cover": "auto"
@@ -337,13 +352,13 @@
       "cover": "auto",
       "items": [
         {
-          "title": "鯊魚寶寶 醫生遊戲系列",
+          "title": "鯊魚寶寶醫生遊戲 全系列",
           "type": "playlist",
           "id": "PLoH5Hm_9zTv1XVGTGxD93N8qYlflBdPbc",
           "cover": "auto"
         },
         {
-          "title": "鯊魚寶寶 睡前童謠",
+          "title": "Baby Shark 睡前童謠有聲書",
           "type": "playlist",
           "id": "PLoH5Hm_9zTv0kJlyFJhkptM9Jk0iuHqwF",
           "cover": "auto"
