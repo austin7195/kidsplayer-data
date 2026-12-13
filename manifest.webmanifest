@@ -3,7 +3,11 @@
   "short_name": "童趣屋",
   "start_url": "./",
   "scope": "./",
-  "display": "standalone",
+  "display": "fullscreen",
+  "display_override": [
+    "fullscreen",
+    "standalone"
+  ],
   "orientation": "any",
   "background_color": "#C9EBFF",
   "theme_color": "#C9EBFF",
