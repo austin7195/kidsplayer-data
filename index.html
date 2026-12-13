@@ -23,9 +23,9 @@
 <link rel="icon" href="icon-192.png">
 <style>
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent;-webkit-touch-callout:none}
-html,body{margin:0;height:100%;overflow:hidden;overscroll-behavior:none;background:#C9EBFF}
+html,body{margin:0;height:100%;overflow:hidden;overscroll-behavior:none;background:linear-gradient(180deg,#C9EBFF 0%,#FFF1D6 100%)}
 body{font-family:"PingFang TC","Noto Sans TC","Noto Sans CJK TC","Microsoft JhengHei",sans-serif;user-select:none;-webkit-user-select:none;color:#4A4668}
-#app{--sat:env(safe-area-inset-top,0px);position:fixed;inset:0;display:flex;flex-direction:column;background:linear-gradient(180deg,#C9EBFF 0%,#E4F6F2 55%,#FFF1D6 100%);overflow:hidden}
+#app{--sat:min(env(safe-area-inset-top,0px),24px);position:fixed;inset:0;display:flex;flex-direction:column;background:linear-gradient(180deg,#C9EBFF 0%,#E4F6F2 55%,#FFF1D6 100%);overflow:hidden}
 #deco{position:absolute;inset:0;pointer-events:none;z-index:0}
 #deco i{position:absolute;font-style:normal;opacity:.8;line-height:1}
 #head{position:relative;z-index:2;flex:none;display:flex;align-items:center;justify-content:center;
@@ -128,7 +128,7 @@ body.home #inst.on{display:flex}
 <script>
 (function(){
 'use strict';
-var WEB_VER='1.5.5';
+var WEB_VER='1.5.6';
 var RAW='https://raw.githubusercontent.com/austin7195/kidsplayer-data/main/catalog.json';
 var LC=['#FF6F91','#FFB000','#2FBF8F','#3BA9F0','#9B6BFF','#FF6F91','#FFB000'];
 var $=function(s){return document.querySelector(s)};
@@ -162,7 +162,7 @@ function layout(){
   var s=root.style;
   s.setProperty('--cols',cols);
   s.setProperty('--padx',padx+'px');
-  s.setProperty('--sat',short?'0px':'env(safe-area-inset-top,0px)');
+  s.setProperty('--sat',short?'0px':'min(env(safe-area-inset-top,0px),24px)');
   s.setProperty('--gap',gap+'px');
   s.setProperty('--ts',ts+'px');
   s.setProperty('--tb',Math.max(3,Math.round(ts/9))+'px');
@@ -187,6 +187,7 @@ function layout(){
   var rowh=(avail-(R-1)*gap)/R;
   s.setProperty('--rowh',Math.max(60,rowh)+'px');
   layoutInfo={cols:cols,rows:R};
+  fixHead();
 }
 
 /* ---------- 背景裝飾 ---------- */
@@ -247,6 +248,16 @@ function setHeader(title,mode,dot){
   document.body.className=mode==='home'?'home':'';
   $('#ver').textContent=mode==='home'?'V'+WEB_VER:'';
   $('#dev').textContent=mode==='home'?'開發者　芸爸':'';
+  fixHead();
+}
+/* 第二、三層：頂標若會壓到「返回」鍵，就把標題整個往右推開 */
+function fixHead(){
+  var h=$('#head'),bk=$('#back');
+  h.style.paddingLeft='';
+  if(bk.style.display==='none')return;
+  var b=bk.getBoundingClientRect(),t=$('#title').getBoundingClientRect();
+  var d=b.right+10-t.left;
+  if(d>0)h.style.paddingLeft=Math.ceil(d*2)+'px';
 }
 
 /* cell: {title,img,fallback,dot,open:function} */
