@@ -3,10 +3,6 @@
   "log": [
     {
       "date": "2026-12-14",
-      "text": "新增主題「警長啦咘啦哆」"
-    },
-    {
-      "date": "2026-12-14",
       "text": "Live直播 新增「警長啦咘啦哆」與「湯姆貓與傑利鼠」"
     },
     {
@@ -87,13 +83,13 @@
           "cover": "auto"
         },
         {
-          "title": "警長啦咘啦哆 直播",
+          "title": "警長啦咘啦哆",
           "type": "live",
           "id": "AW9TMKGP_R8",
           "cover": "auto"
         },
         {
-          "title": "Tom and Jerry 24H 直播",
+          "title": "湯姆貓與傑利鼠",
           "type": "live",
           "id": "rEKifG2XUZg",
           "cover": "auto"
@@ -137,4 +133,112 @@
         {
           "title": "貝貝彬 跳舞系列",
           "type": "playlist",
-          "id
+          "id": "PLmvbJUFMx9ZN3mqVg7QpAUCHWe-JT0Gn7",
+          "cover": "dance"
+        }
+      ]
+    },
+    {
+      "name": "救援小英雄",
+      "cover": "auto",
+      "items": [
+        {
+          "title": "救援小英雄 S2",
+          "type": "playlist",
+          "id": "PLVpLCK4usJs0",
+          "cover": "rescue_s2"
+        },
+        {
+          "title": "救援小英雄 S5",
+          "type": "playlist",
+          "id": "PLYN4eZs_WelM",
+          "cover": "rescue"
+        }
+      ]
+    },
+    {
+      "name": "東森幼幼台金曲",
+      "cover": "auto",
+      "items": [
+        {
+          "title": "台語兒歌",
+          "type": "playlist",
+          "id": "PLo_HY74ov2N2rrpzWYTIt2OZ84Ojm1AJz",
+          "cover": "yoyo_tw"
+        },
+        {
+          "title": "YOYO點點名金曲 MV",
+          "type": "playlist",
+          "id": "PLo_HY74ov2N1X_i77hkzQUwVQ-jjfLP9K",
+          "cover": "yoyo_mv"
+        },
+        {
+          "title": "熱門金曲卡通排行榜",
+          "type": "playlist",
+          "id": "PLo_HY74ov2N2et1uJujCj02oVFiG7XSJF",
+          "cover": "yoyo_top"
+        },
+        {
+          "title": "客語版點點名金曲",
+          "type": "playlist",
+          "id": "PLo_HY74ov2N048FiOaNB6mCaLR6AsvVh9",
+          "cover": "yoyo_hk"
+        },
+        {
+          "title": "Q版經典金曲 MV",
+          "type": "playlist",
+          "id": "PLo_HY74ov2N0OqMxr1XgzjLe1-QKaA36z",
+          "cover": "yoyo_q"
+        },
+        {
+          "title": "YOYO一起唱",
+          "type": "playlist",
+          "id": "PLo_HY74ov2N1gKJ5RGRrLtPOazPwCEyvw",
+          "cover": "yoyo_sing"
+        },
+        {
+          "title": "YOYO音樂盒",
+          "type": "playlist",
+          "id": "PLo_HY74ov2N27-SsCbtUeA51okoeE3NUA",
+          "cover": "yoyo_box"
+        }
+      ]
+    },
+    {
+      "name": "光之美少女",
+      "cover": "auto",
+      "items": [
+        {
+          "title": "美妙寵物光之美少女",
+          "type": "playlist",
+          "id": "PLPigENB3mw78",
+          "cover": "precure"
+        },
+        {
+          "title": "名偵探光之美少女",
+          "type": "playlist",
+          "id": "PLancnXO_Y2yk",
+          "cover": "precure2"
+        }
+      ]
+    },
+    {
+      "name": "碰碰狐和多奇",
+      "cover": "auto",
+      "items": [
+        {
+          "title": "和多奇一起玩顏色系列",
+          "type": "video",
+          "id": "XdKEuoagWzw",
+          "cover": "colors"
+        },
+        {
+          "title": "和多奇一起踢足球",
+          "type": "video",
+          "id": "NV3GWWqdvVo",
+          "cover": "soccer"
+        },
+        {
+          "title": "奇幻城嘉年華 音樂電影",
+          "type": "video",
+          "id": "t
