@@ -2,6 +2,10 @@
   "wishUrl": "https://script.google.com/macros/s/AKfycby-ntZSxwDAQt2kl2HOBBe0jNWIVO5Gm9SpYeuH0bj_iUJFmjF0-VxIH3kDC_p-K-Mg/exec",
   "log": [
     {
+      "date": "2026-12-14",
+      "text": "新增主題「粉紅豬小妹」（1 個播放清單）"
+    },
+    {
       "date": "2026-12-12",
       "text": "新增主題「注音學習篇」（1 個播放清單）"
     },
@@ -471,6 +475,18 @@
           "title": "注音學習篇",
           "type": "playlist",
           "id": "PLMcWo7WfMTKkb4VmnfoqjT3AtZa_JDvJF",
+          "cover": "auto"
+        }
+      ]
+    },
+    {
+      "name": "粉紅豬小妹",
+      "cover": "auto",
+      "items": [
+        {
+          "title": "小豬佩奇播放清單 2025",
+          "type": "playlist",
+          "id": "PL75pV8lKD9f4OdMu4qHbocJB5UveQEZBD",
           "cover": "auto"
         }
       ]
