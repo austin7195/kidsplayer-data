@@ -3,7 +3,7 @@
   "log": [
     {
       "date": "2026-12-14",
-      "text": "Live直播 新增「警長啦咘啦哆」與「湯姆貓與傑利鼠」"
+      "text": "Live直播 新增「警長啦咘啦哆 直播」與「Tom and Jerry 24H 直播」"
     },
     {
       "date": "2026-12-14",
@@ -83,13 +83,13 @@
           "cover": "auto"
         },
         {
-          "title": "警長啦咘啦哆",
+          "title": "警長啦咘啦哆 直播",
           "type": "live",
           "id": "AW9TMKGP_R8",
           "cover": "auto"
         },
         {
-          "title": "湯姆貓與傑利鼠",
+          "title": "Tom and Jerry 24H 直播",
           "type": "live",
           "id": "rEKifG2XUZg",
           "cover": "auto"
@@ -241,4 +241,299 @@
         {
           "title": "奇幻城嘉年華 音樂電影",
           "type": "video",
-          "id": "t
+          "id": "tBLpdnL_wg8",
+          "cover": "movie"
+        }
+      ]
+    },
+    {
+      "name": "汪汪隊立大功",
+      "cover": "auto",
+      "items": [
+        {
+          "title": "水上救援",
+          "type": "playlist",
+          "id": "PLYCEcU_M9ywMS03iA1WBzebMgVCQnSuqu",
+          "cover": "water"
+        },
+        {
+          "title": "空中救援",
+          "type": "playlist",
+          "id": "PLYCEcU_M9ywNk5unqQP7HWi8Yhf8K9K5S",
+          "cover": "air"
+        },
+        {
+          "title": "消防救援",
+          "type": "playlist",
+          "id": "PLYCEcU_M9ywMTAMXjTBczBFKDEKuQALEj",
+          "cover": "fire"
+        },
+        {
+          "title": "恐龍與叢林救援",
+          "type": "playlist",
+          "id": "PLBHL-A1Erx5U",
+          "cover": "dino"
+        },
+        {
+          "title": "小礫與工程家族",
+          "type": "playlist",
+          "id": "PLFUKtiKiKlJE",
+          "cover": "cons"
+        }
+      ]
+    },
+    {
+      "name": "巧虎TV",
+      "cover": "auto",
+      "items": [
+        {
+          "title": "1-2歲適用",
+          "type": "playlist",
+          "id": "PLMyYSBfFp63H2uRcE1X8rR3nRaWsdg1Ai",
+          "cover": "age1"
+        },
+        {
+          "title": "2-3歲（小小班適用）",
+          "type": "playlist",
+          "id": "PLMyYSBfFp63EjUFK9YLn_qzzAZAasJP1t",
+          "cover": "age2"
+        },
+        {
+          "title": "3-4歲（小班生適用）",
+          "type": "playlist",
+          "id": "PLMyYSBfFp63EmPxdRCT86ryb-xQKcUh8l",
+          "cover": "age3"
+        },
+        {
+          "title": "4-5歲（中班生適用）",
+          "type": "playlist",
+          "id": "PLMyYSBfFp63EhtaHi4fiDCSaSx7g7wO6_",
+          "cover": "age4"
+        },
+        {
+          "title": "5-6歲（大班生適用）",
+          "type": "playlist",
+          "id": "PLMyYSBfFp63H7nV4megrwYY9PkCNL3dIn",
+          "cover": "age5"
+        },
+        {
+          "title": "可愛巧虎島 S13",
+          "type": "playlist",
+          "id": "PLBaWgYb-4xpI",
+          "cover": "island"
+        },
+        {
+          "title": "可愛巧虎島 S12",
+          "type": "playlist",
+          "id": "PLVWUlCriu9xQ",
+          "cover": "island2"
+        }
+      ]
+    },
+    {
+      "name": "Super Wings 中文版",
+      "title": "Super Wings",
+      "cover": "auto",
+      "items": [
+        {
+          "title": "Super Wings S1",
+          "type": "playlist",
+          "id": "PLo_HY74ov2N2kF9wwBnib-QyY7zY_et7T",
+          "cover": "sw1"
+        },
+        {
+          "title": "Super Wings S2",
+          "type": "playlist",
+          "id": "PLo_HY74ov2N2272pkz2foZXrjsTGD443z",
+          "cover": "sw2"
+        },
+        {
+          "title": "Super Wings S3",
+          "type": "playlist",
+          "id": "PLo_HY74ov2N1CPsj0T5x7565jPU1p7iq8",
+          "cover": "sw3"
+        },
+        {
+          "title": "Super Wings S4",
+          "type": "playlist",
+          "id": "PLo_HY74ov2N0QNQXPEkprrWw2ybHd6FOB",
+          "cover": "sw4"
+        },
+        {
+          "title": "Super Wings S5",
+          "type": "playlist",
+          "id": "PLo_HY74ov2N2l2qdAIkUDIwFapRMzULH4",
+          "cover": "sw5"
+        }
+      ]
+    },
+    {
+      "name": "蠟筆小新",
+      "cover": "auto",
+      "items": [
+        {
+          "title": "蠟筆小新 TV版",
+          "type": "playlist",
+          "id": "PLDfDiflGwSuU4JCQiQBbzukgdGGKD81Jq",
+          "cover": "live_shin"
+        }
+      ]
+    },
+    {
+      "name": "鯊魚寶寶兒歌",
+      "cover": "auto",
+      "items": [
+        {
+          "title": "鯊魚寶寶醫生遊戲 全系列",
+          "type": "playlist",
+          "id": "PLoH5Hm_9zTv1XVGTGxD93N8qYlflBdPbc",
+          "cover": "auto"
+        },
+        {
+          "title": "Baby Shark 睡前童謠有聲書",
+          "type": "playlist",
+          "id": "PLoH5Hm_9zTv0kJlyFJhkptM9Jk0iuHqwF",
+          "cover": "auto"
+        },
+        {
+          "title": "鯊魚寶寶人氣兒歌 1",
+          "type": "playlist",
+          "id": "PLoH5Hm_9zTv3PEzT2OWh6AZb6QWr4Ywll",
+          "cover": "auto"
+        },
+        {
+          "title": "鯊魚寶寶人氣兒歌 2",
+          "type": "playlist",
+          "id": "PLoH5Hm_9zTv0m4bZZgAQ24rYKYFC17Oni",
+          "cover": "auto"
+        },
+        {
+          "title": "鯊魚寶寶人氣兒歌 3",
+          "type": "playlist",
+          "id": "PLoH5Hm_9zTv1hjYQ5D13ohnZ7gPA5MUNt",
+          "cover": "auto"
+        },
+        {
+          "title": "鯊魚寶寶人氣兒歌 4",
+          "type": "playlist",
+          "id": "PLoH5Hm_9zTv1V3d7elhmcOV5R62nFs8BR",
+          "cover": "auto"
+        }
+      ]
+    },
+    {
+      "name": "媽媽老師",
+      "cover": "auto",
+      "items": [
+        {
+          "title": "動物小知識",
+          "type": "playlist",
+          "id": "PLwN20yop8FBZ8072HSN1_QjuGyjaiKkUd",
+          "cover": "auto"
+        },
+        {
+          "title": "中國節慶與文化",
+          "type": "playlist",
+          "id": "PLwN20yop8FBbz1mD32UfpLDli4o4MEe_D",
+          "cover": "auto"
+        },
+        {
+          "title": "生活能力好好學",
+          "type": "playlist",
+          "id": "PLwN20yop8FBZ99uDhpqdkdokwe7R27g45",
+          "cover": "auto"
+        },
+        {
+          "title": "好奇科學 為什麼？怎麼會？",
+          "type": "playlist",
+          "id": "PLwN20yop8FBZWBFG6V7l78Lpg8ZPjIJkt",
+          "cover": "auto"
+        },
+        {
+          "title": "戶外大冒險",
+          "type": "playlist",
+          "id": "PLwN20yop8FBYE-Ec38awRtIs4dB-UZjW2",
+          "cover": "auto"
+        },
+        {
+          "title": "簡單科學小實驗",
+          "type": "playlist",
+          "id": "PLwN20yop8FBavwRiK2hYVUkdS_Jm_m9yr",
+          "cover": "auto"
+        },
+        {
+          "title": "神奇昆蟲與小生物",
+          "type": "playlist",
+          "id": "PLwN20yop8FBZfHqu5fpgMeBN4NFZI9GTO",
+          "cover": "auto"
+        },
+        {
+          "title": "冬天與節慶樂趣",
+          "type": "playlist",
+          "id": "PLQXhPvPZJOmI",
+          "cover": "auto"
+        },
+        {
+          "title": "母親節特輯",
+          "type": "playlist",
+          "id": "PLwN20yop8FBZV41wWUvSWdmlX5ErkYV0r",
+          "cover": "auto"
+        },
+        {
+          "title": "農曆新年",
+          "type": "playlist",
+          "id": "PLwN20yop8FBZBYRU99JcKVV4k6JMhA1pa",
+          "cover": "auto"
+        }
+      ]
+    },
+    {
+      "name": "注音學習篇",
+      "cover": "auto",
+      "items": [
+        {
+          "title": "注音學習篇",
+          "type": "playlist",
+          "id": "PLMcWo7WfMTKkb4VmnfoqjT3AtZa_JDvJF",
+          "cover": "auto"
+        }
+      ]
+    },
+    {
+      "name": "粉紅豬小妹",
+      "cover": "auto",
+      "items": [
+        {
+          "title": "小豬佩奇播放清單 2025",
+          "type": "playlist",
+          "id": "PL75pV8lKD9f4OdMu4qHbocJB5UveQEZBD",
+          "cover": "auto"
+        },
+        {
+          "title": "小猪佩奇第三季",
+          "type": "playlist",
+          "id": "PL75pV8lKD9f5oSEbBkofqBApolYqeCPeD",
+          "cover": "auto"
+        },
+        {
+          "title": "小猪佩奇第四季",
+          "type": "playlist",
+          "id": "PL75pV8lKD9f509NqmtXPgGW8s90cIVqoo",
+          "cover": "auto"
+        },
+        {
+          "title": "粉紅豬小妹愛讀書📚",
+          "type": "playlist",
+          "id": "PL75pV8lKD9f573Dou_3a9ak3bf--7O-xV",
+          "cover": "auto"
+        },
+        {
+          "title": "粉紅豬小妹 💪 要保持身體健康哦",
+          "type": "playlist",
+          "id": "PL75pV8lKD9f5Xb7WJyC_2R3IpLvxB1wJY",
+          "cover": "auto"
+        }
+      ]
+    }
+  ]
+}
