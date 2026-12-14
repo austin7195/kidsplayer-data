@@ -3,6 +3,10 @@
   "log": [
     {
       "date": "2026-12-14",
+      "text": "光之美少女 新增 2 部電影與 1 個播放清單"
+    },
+    {
+      "date": "2026-12-14",
       "text": "瑪莎與熊 新增 6 個播放清單"
     },
     {
@@ -227,6 +231,24 @@
           "type": "playlist",
           "id": "PLancnXO_Y2yk",
           "cover": "precure2"
+        },
+        {
+          "title": "光之美少女電影 ALL STARS F（國語）",
+          "type": "video",
+          "id": "_yIsMq31uM4",
+          "cover": "auto"
+        },
+        {
+          "title": "美妙寵物 光之美少女電影：心跳加速♡遊戲世界大冒險！（日語）",
+          "type": "video",
+          "id": "RvSncYnV1hc",
+          "cover": "auto"
+        },
+        {
+          "title": "熱情閃耀！光之美少女",
+          "type": "playlist",
+          "id": "PLq5Jyqc0VQzR182pOCGxh5phf8g_syhfW",
+          "cover": "auto"
         }
       ]
     },
