@@ -3,6 +3,10 @@
   "log": [
     {
       "date": "2026-12-14",
+      "text": "瑪莎與熊 新增 6 個播放清單"
+    },
+    {
+      "date": "2026-12-14",
       "text": "新增主題「瑪莎與熊」（1 個播放清單）"
     },
     {
@@ -547,6 +551,42 @@
           "title": "瑪莎與熊",
           "type": "playlist",
           "id": "PL-WDURy0fRf9QySDgfAvvJIHGtYPK4Jjx",
+          "cover": "auto"
+        },
+        {
+          "title": "瑪莎與熊: Season 1",
+          "type": "playlist",
+          "id": "PL-WDURy0fRf9ww9A97fr7xCXQJmsaQpxJ",
+          "cover": "auto"
+        },
+        {
+          "title": "瑪莎與熊: Season 2",
+          "type": "playlist",
+          "id": "PL-WDURy0fRf-ktpTDIsQmCXLz8asx3EWB",
+          "cover": "auto"
+        },
+        {
+          "title": "瑪莎與熊: Season 3",
+          "type": "playlist",
+          "id": "PL-WDURy0fRf93ORsBWu-ceV6J2o3p3fEm",
+          "cover": "auto"
+        },
+        {
+          "title": "瑪莎與熊: Season 5",
+          "type": "playlist",
+          "id": "PL-WDURy0fRf9H6t9PQsH5jua0XYFCksoT",
+          "cover": "auto"
+        },
+        {
+          "title": "瑪莎與熊: Season 6",
+          "type": "playlist",
+          "id": "PL-WDURy0fRf9fwGLq8_yT1UK0w7RJ0m1a",
+          "cover": "auto"
+        },
+        {
+          "title": "瑪莎與熊: Season 7",
+          "type": "playlist",
+          "id": "PL-WDURy0fRf8Uh9CKipni7Kte80w8RWp5",
           "cover": "auto"
         }
       ]
