@@ -3,6 +3,10 @@
   "log": [
     {
       "date": "2026-12-14",
+      "text": "Live直播 新增「大榕樹故事 24H 直播」"
+    },
+    {
+      "date": "2026-12-14",
       "text": "新增主題「瑪莎與熊」（1 個播放清單）"
     },
     {
@@ -96,6 +100,12 @@
           "title": "Tom and Jerry 24H 直播",
           "type": "live",
           "id": "rEKifG2XUZg",
+          "cover": "auto"
+        },
+        {
+          "title": "大榕樹故事 24H 直播",
+          "type": "live",
+          "id": "LiZK1kt6vtE",
           "cover": "auto"
         }
       ]
@@ -409,3 +419,61 @@
           "title": "鯊魚寶寶人氣兒歌 2",
           "type": "playlist",
           "id": "PLoH5Hm_9zTv0m4bZZgAQ24rYKYFC17Oni",
+          "cover": "auto"
+        },
+        {
+          "title": "鯊魚寶寶人氣兒歌 3",
+          "type": "playlist",
+          "id": "PLoH5Hm_9zTv1hjYQ5D13ohnZ7gPA5MUNt",
+          "cover": "auto"
+        },
+        {
+          "title": "鯊魚寶寶人氣兒歌 4",
+          "type": "playlist",
+          "id": "PLoH5Hm_9zTv1V3d7elhmcOV5R62nFs8BR",
+          "cover": "auto"
+        }
+      ]
+    },
+    {
+      "name": "媽媽老師",
+      "cover": "auto",
+      "items": [
+        {
+          "title": "動物小知識",
+          "type": "playlist",
+          "id": "PLwN20yop8FBZ8072HSN1_QjuGyjaiKkUd",
+          "cover": "auto"
+        },
+        {
+          "title": "中國節慶與文化",
+          "type": "playlist",
+          "id": "PLwN20yop8FBbz1mD32UfpLDli4o4MEe_D",
+          "cover": "auto"
+        },
+        {
+          "title": "生活能力好好學",
+          "type": "playlist",
+          "id": "PLwN20yop8FBZ99uDhpqdkdokwe7R27g45",
+          "cover": "auto"
+        },
+        {
+          "title": "好奇科學 為什麼？怎麼會？",
+          "type": "playlist",
+          "id": "PLwN20yop8FBZWBFG6V7l78Lpg8ZPjIJkt",
+          "cover": "auto"
+        },
+        {
+          "title": "戶外大冒險",
+          "type": "playlist",
+          "id": "PLwN20yop8FBYE-Ec38awRtIs4dB-UZjW2",
+          "cover": "auto"
+        },
+        {
+          "title": "簡單科學小實驗",
+          "type": "playlist",
+          "id": "PLwN20yop8FBavwRiK2hYVUkdS_Jm_m9yr",
+          "cover": "auto"
+        },
+        {
+          "title": "神奇昆蟲與
