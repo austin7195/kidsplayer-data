@@ -3,6 +3,10 @@
   "log": [
     {
       "date": "2026-12-14",
+      "text": "粉紅豬小妹 新增 4 個播放清單"
+    },
+    {
+      "date": "2026-12-14",
       "text": "新增主題「粉紅豬小妹」（1 個播放清單）"
     },
     {
@@ -484,9 +488,33 @@
       "cover": "auto",
       "items": [
         {
-          "title": "粉紅豬小妹2025",
+          "title": "小豬佩奇播放清單 2025",
           "type": "playlist",
           "id": "PL75pV8lKD9f4OdMu4qHbocJB5UveQEZBD",
+          "cover": "auto"
+        },
+        {
+          "title": "小猪佩奇第三季",
+          "type": "playlist",
+          "id": "PL75pV8lKD9f5oSEbBkofqBApolYqeCPeD",
+          "cover": "auto"
+        },
+        {
+          "title": "小猪佩奇第四季",
+          "type": "playlist",
+          "id": "PL75pV8lKD9f509NqmtXPgGW8s90cIVqoo",
+          "cover": "auto"
+        },
+        {
+          "title": "粉紅豬小妹愛讀書📚",
+          "type": "playlist",
+          "id": "PL75pV8lKD9f573Dou_3a9ak3bf--7O-xV",
+          "cover": "auto"
+        },
+        {
+          "title": "粉紅豬小妹 💪 要保持身體健康哦",
+          "type": "playlist",
+          "id": "PL75pV8lKD9f5Xb7WJyC_2R3IpLvxB1wJY",
           "cover": "auto"
         }
       ]
