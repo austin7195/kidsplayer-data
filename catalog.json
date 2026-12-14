@@ -3,10 +3,6 @@
   "log": [
     {
       "date": "2026-12-14",
-      "text": "Live直播 新增「大榕樹故事 24H 直播」"
-    },
-    {
-      "date": "2026-12-14",
       "text": "新增主題「瑪莎與熊」（1 個播放清單）"
     },
     {
@@ -102,12 +98,6 @@
           "id": "rEKifG2XUZg",
           "cover": "auto"
         },
-        {
-          "title": "大榕樹故事 24H 直播",
-          "type": "live",
-          "id": "LiZK1kt6vtE",
-          "cover": "auto"
-        }
       ]
     },
     {
