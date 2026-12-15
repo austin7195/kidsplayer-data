@@ -2,6 +2,10 @@
   "wishUrl": "https://script.google.com/macros/s/AKfycby-ntZSxwDAQt2kl2HOBBe0jNWIVO5Gm9SpYeuH0bj_iUJFmjF0-VxIH3kDC_p-K-Mg/exec",
   "log": [
     {
+      "date": "2026-12-15",
+      "text": "Live直播 新增「家事小達人 S1+S2 馬拉松直播」與「寶貝多米 多米的恐龍狂歡派對」"
+    },
+    {
       "date": "2026-12-14",
       "text": "光之美少女 新增 2 部電影與 1 個播放清單"
     },
@@ -104,6 +108,18 @@
           "title": "Tom and Jerry 24H 直播",
           "type": "live",
           "id": "rEKifG2XUZg",
+          "cover": "auto"
+        },
+        {
+          "title": "家事小達人 S1+S2 馬拉松直播",
+          "type": "live",
+          "id": "8s6WrYhHPKA",
+          "cover": "auto"
+        },
+        {
+          "title": "寶貝多米 多米的恐龍狂歡派對",
+          "type": "live",
+          "id": "_VTZ6SKmkD0",
           "cover": "auto"
         }
       ]
