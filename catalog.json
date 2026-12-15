@@ -3,7 +3,7 @@
   "log": [
     {
       "date": "2026-12-15",
-      "text": "Live直播 新增「家事小達人 S1+S2 馬拉松直播」與「寶貝多米 多米的恐龍狂歡派對」"
+      "text": "Live直播 新增「家事小達人 直播」與「多米的恐龍狂歡派對 直播」"
     },
     {
       "date": "2026-12-14",
@@ -19,7 +19,7 @@
     },
     {
       "date": "2026-12-14",
-      "text": "Live直播 新增「警長啦咘啦哆 直播」與「Tom and Jerry 24H 直播」"
+      "text": "Live直播 新增「警長啦咘啦哆 直播」與「湯姆貓與傑利鼠 直播」"
     },
     {
       "date": "2026-12-14",
@@ -57,37 +57,37 @@
       "dot": true,
       "items": [
         {
-          "title": "東森幼幼台 24HR 直播",
+          "title": "東森幼幼金曲 直播",
           "type": "live",
           "id": "BjY_jXI15ks",
           "cover": "yoyo"
         },
         {
-          "title": "蠟筆小新 TV版",
+          "title": "蠟筆小新 TV版 直播",
           "type": "live",
           "id": "kle4Kb3avS4",
           "cover": "live_shin"
         },
         {
-          "title": "蠟筆小新 劇場版",
+          "title": "蠟筆小新 劇場版 直播",
           "type": "live",
           "id": "jAX6TIKSPio",
           "cover": "live_shinm"
         },
         {
-          "title": "新哆啦A夢",
+          "title": "新哆啦A夢 直播",
           "type": "live",
           "id": "xTYgMy0ZMuo",
           "cover": "live_dora"
         },
         {
-          "title": "我們這一家",
+          "title": "我們這一家 直播",
           "type": "live",
           "id": "g4pN3pK1XvY",
           "cover": "live_family"
         },
         {
-          "title": "中華一番",
+          "title": "中華一番 直播",
           "type": "live",
           "id": "M9NCwwyUPpQ",
           "cover": "live_chuka"
@@ -105,19 +105,19 @@
           "cover": "auto"
         },
         {
-          "title": "Tom and Jerry 24H 直播",
+          "title": "湯姆貓與傑利鼠 直播",
           "type": "live",
           "id": "rEKifG2XUZg",
           "cover": "auto"
         },
         {
-          "title": "家事小達人 S1+S2 馬拉松直播",
+          "title": "家事小達人馬拉松 直播",
           "type": "live",
           "id": "8s6WrYhHPKA",
           "cover": "auto"
         },
         {
-          "title": "寶貝多米 多米的恐龍狂歡派對",
+          "title": "多米的恐龍狂歡派對 直播",
           "type": "live",
           "id": "_VTZ6SKmkD0",
           "cover": "auto"
