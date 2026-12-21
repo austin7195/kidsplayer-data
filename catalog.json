@@ -2,6 +2,10 @@
   "wishUrl": "https://script.google.com/macros/s/AKfycby-ntZSxwDAQt2kl2HOBBe0jNWIVO5Gm9SpYeuH0bj_iUJFmjF0-VxIH3kDC_p-K-Mg/exec",
   "log": [
     {
+      "date": "2026-12-21",
+      "text": "新增主題「奇妙萌可」（1 個播放清單）"
+    },
+    {
       "date": "2026-12-15",
       "text": "Live直播 新增「家事小達人 直播」與「多米的恐龍狂歡派對 直播」"
     },
@@ -625,6 +629,18 @@
           "title": "瑪莎與熊: Season 7",
           "type": "playlist",
           "id": "PL-WDURy0fRf8Uh9CKipni7Kte80w8RWp5",
+          "cover": "auto"
+        }
+      ]
+    },
+    {
+      "name": "奇妙萌可",
+      "cover": "auto",
+      "items": [
+        {
+          "title": "奇妙萌可",
+          "type": "playlist",
+          "id": "PLLCIfePOzfis",
           "cover": "auto"
         }
       ]
