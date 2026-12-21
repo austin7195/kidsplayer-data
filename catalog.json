@@ -3,6 +3,10 @@
   "log": [
     {
       "date": "2026-12-21",
+      "text": "「奇妙萌可」新增「🔑奇妙! 萌可 第3季」"
+    },
+    {
+      "date": "2026-12-21",
       "text": "新增主題「奇妙萌可」（1 個播放清單）"
     },
     {
@@ -641,6 +645,12 @@
           "title": "⭐️閃耀流星！奇妙萌可 第5季",
           "type": "playlist",
           "id": "PLLCIfePOzfis",
+          "cover": "auto"
+        },
+        {
+          "title": "🔑奇妙! 萌可 第3季",
+          "type": "playlist",
+          "id": "videoseries",
           "cover": "auto"
         }
       ]
