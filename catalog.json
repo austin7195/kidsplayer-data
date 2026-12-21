@@ -3,6 +3,10 @@
   "log": [
     {
       "date": "2026-12-21",
+      "text": "「奇妙萌可」修正「🔑奇妙! 萌可 第3季」的播放清單 ID（原為 videoseries，改為 PLtuA_vIBFHNElyJ_hFH6JVak__LCxDUPJ）"
+    },
+    {
+      "date": "2026-12-21",
       "text": "「奇妙萌可」新增「🔑奇妙! 萌可 第3季」"
     },
     {
@@ -650,7 +654,7 @@
         {
           "title": "🔑奇妙! 萌可 第3季",
           "type": "playlist",
-          "id": "videoseries",
+          "id": "PLtuA_vIBFHNElyJ_hFH6JVak__LCxDUPJ",
           "cover": "auto"
         }
       ]
