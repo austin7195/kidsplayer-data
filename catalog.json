@@ -2,6 +2,10 @@
   "wishUrl": "https://script.google.com/macros/s/AKfycby-ntZSxwDAQt2kl2HOBBe0jNWIVO5Gm9SpYeuH0bj_iUJFmjF0-VxIH3kDC_p-K-Mg/exec",
   "log": [
     {
+      "date": "2026-12-27",
+      "text": "「Live直播」新增「東森幼幼金曲 直播」；刪除「東森幼幼金曲 直播」"
+    },
+    {
       "date": "2026-12-21",
       "text": "新增主題「奇妙萌可」（1 個播放清單）"
     },
@@ -63,7 +67,7 @@
         {
           "title": "東森幼幼金曲 直播",
           "type": "live",
-          "id": "BjY_jXI15ks",
+          "id": "G1dTRxyQoiY",
           "cover": "yoyo"
         },
         {
